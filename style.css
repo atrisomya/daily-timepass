@@ -1,0 +1,84 @@
+:root{color-scheme:light;--bg:#e4dbfa;--ink:#1c1231;--soft:#56486f;--sub:#ffe04a;--screen:#15101f;--acc:#2450d8;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;--body:"DM Sans Variable","DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--ink);font:500 17px/1.45 var(--body)}
+body[data-g=bollywood]{--acc:#c4125f}
+button,input{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:640px;margin:0 auto;padding:16px 16px 48px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.1;letter-spacing:.01em}
+h1{font-size:clamp(46px,14vw,76px)}
+p{margin:0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-bottom:14px}
+.back{font-weight:700;min-height:44px;padding:0 14px 0 0}
+.back:hover{text-decoration:underline}
+.pill{background:#fff;border-radius:99px;padding:7px 15px;font-weight:700;white-space:nowrap}
+
+/* home */
+.streak{margin:16px 0 26px;background:#fff;border-radius:20px;padding:18px}
+.streak .row{display:flex;align-items:center;gap:16px}
+.streak .n{font:400 62px/1 var(--display);color:#d63a12;min-width:1ch}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:16px;text-align:center;font-size:13px;font-weight:650;color:var(--soft)}
+.week i{display:grid;place-items:center;height:36px;border-radius:10px;background:#ece6f8;font-style:normal;margin-bottom:3px;font-size:17px}
+.week .on i{background:#d63a12;color:#fff}
+.week .free i{background:#bfe3f5}
+.week .now i{box-shadow:inset 0 0 0 2px var(--ink)}
+h2{font-size:29px}
+.lead{color:var(--soft);margin:4px 0 14px}
+.tix{display:grid;gap:14px}
+.tick{width:100%;text-align:left;color:#fff;background:var(--c);border-radius:18px;display:grid;grid-template-columns:1fr 104px;overflow:hidden;
+  -webkit-mask:radial-gradient(circle 11px at calc(100% - 104px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 104px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat;
+  mask:radial-gradient(circle 11px at calc(100% - 104px) 0,#0000 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 11px at calc(100% - 104px) 100%,#0000 98%,#000) bottom/100% 51% no-repeat}
+@media(hover:hover){.tick:hover{filter:brightness(1.12)}}
+.tick>span{padding:18px;display:block;min-width:0}
+.tick b{display:block;font:400 37px/1.1 var(--display)}
+.tick em{font-style:normal;font-weight:600}
+.tick>.stub{border-left:3px dashed #ffffff8c;display:grid;place-items:center;text-align:center;font-weight:750;padding:8px;line-height:1.25}
+.foot{margin-top:22px;color:var(--soft);font-weight:600}
+
+/* game */
+.screen{background:var(--screen);border-radius:18px;overflow:hidden;margin-top:12px;border-bottom:8px solid var(--acc)}
+.clues{list-style:none;margin:0;padding:20px 18px 18px;min-height:176px;display:flex;flex-direction:column;justify-content:flex-end;gap:13px}
+.clues li{color:#e9e2f7;font-size:17px;line-height:1.35;text-align:center;text-wrap:balance}
+.clues li.new{color:var(--sub);font-size:clamp(23px,6.6vw,30px);font-weight:700;line-height:1.24}
+.clues small{display:block;font-size:14px;font-weight:650;color:#ff9c90;margin-top:2px}
+.clues small.r{color:#7fe3a4}
+.reel{display:flex;gap:6px;padding:0 18px 18px}
+.reel i{flex:1;height:7px;border-radius:4px;background:#443a59}
+.reel .x{background:#ff7d6e}.reel .y{background:#4fd884}.reel .cur{background:var(--sub)}
+form{margin-top:16px;position:relative}
+label{font-weight:700;display:block;margin-bottom:7px}
+input{width:100%;height:56px;border:2px solid var(--ink);border-radius:14px;padding:0 16px;font-size:18px;font-weight:600;background:#fff}
+input::placeholder{color:#75698c;font-weight:500}
+.sug{list-style:none;margin:6px 0 0;padding:5px;background:#fff;border:2px solid var(--ink);border-radius:14px}
+.sug li{padding:11px 12px;border-radius:9px;font-weight:600;cursor:pointer}
+.sug li[aria-selected=true],.sug li:hover{background:var(--bg)}
+.sug .none{color:var(--soft);cursor:default;background:none!important}
+.acts{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.btn{min-height:54px;padding:0 20px;border-radius:14px;font-weight:750;background:#fff;border:2px solid var(--ink)}
+@media(hover:hover){.btn:hover:not(:disabled){background:var(--sub)}}
+.btn.main{flex:1;background:var(--acc);border-color:var(--acc);color:#fff}
+@media(hover:hover){.btn.main:hover:not(:disabled){background:var(--ink);border-color:var(--ink)}}
+.btn.main:disabled{background:#cdc1e8;border-color:#cdc1e8;color:#5b4d77;cursor:default}
+.res{text-align:center;padding:24px 18px 4px;color:#fff}
+.res h2{font-size:clamp(38px,11.5vw,62px);color:var(--sub);text-wrap:balance;overflow-wrap:break-word}
+.res p{font-weight:650;margin-top:6px}
+.done .clues{min-height:0}
+.after{background:#fff;border-radius:18px;padding:18px;margin-top:14px}
+.after h3{font-size:25px;margin-bottom:12px}
+.bars{display:grid;gap:5px;margin-top:4px}
+.bars div{display:grid;grid-template-columns:22px 1fr;align-items:center;font-weight:700;font-size:15px}
+.bars span{background:#ddd3f2;border-radius:6px;padding:3px 9px;min-width:28px;text-align:right}
+.bars .me span{background:var(--acc);color:#fff}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);width:max-content;max-width:90%;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:650;opacity:0;pointer-events:none;transition:opacity .2s;z-index:9}
+.toast.on{opacity:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){
+  .clues li.new{animation:up .4s cubic-bezier(.2,.9,.3,1)}
+  @keyframes up{from{opacity:0;transform:translateY(16px)}}
+  .shake{animation:sh .35s}
+  @keyframes sh{25%{transform:translateX(-8px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+}
